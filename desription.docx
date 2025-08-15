@@ -1,0 +1,281 @@
+**********************************GRID SISTEM*********************************** 
+
+ 
+
+->Daca folosim container-fluid o sa ocupe 100wv adica tot widthul  
+
+-> row reprezinta un row in container 
+
+ca sa scriem ceva intr un row folosim .col 
+
+si inauntrul unui col punem .box ccare e stilizat de noi 
+
+daca scrie doar .col o sa ia cat mai mult posibil staiu posibil 
+
+-> aici o sa avem 2 col intr un row care o sa apara unul langa altul intr un row 
+
+Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nobis debitis ab eos maxime in est hic, illum quia quis accusantium autem, nam pariatur, veniam magni ut et reiciendis?  
+
+Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nobis debitis ab eos maxime in est hic, illum quia quis accusantium autem, nam pariatur, veniam magni ut et reiciendis?  
+
+-> Un row foloseste flexbox pentru a folosi col in row -> Sistemul pe care il foloseste row este de 12 coloane, adica aici ca exemplu avem 4 coloane iar una ocupa 6 coloane deci jumatate din tot row-unul  
+
+Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nobis debitis ab eos maxime in est hic, illum quia quis accusantium autem, nam pariatur, veniam magni ut et reiciendis?  
+
+Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nobis debitis ab eos maxime in est hic, illum quia quis accusantium autem, nam pariatur, veniam magni ut et reiciendis?  
+
+Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nobis debitis ab eos maxime in est hic, illum quia quis accusantium autem, nam pariatur, veniam magni ut et reiciendis?  
+
+Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nobis debitis ab eos maxime in est hic, illum quia quis accusantium autem, nam pariatur, veniam magni ut et reiciendis?  
+
+-> daca o sa avem in clase mai mult de 12 coloane scrise se va rupe pe urmatorul row -> Offset -> Folosim Offset pentru de exemplu avem doua coloane de col-3 si vrem intre ele sa avem un spatiu de o coloana - pentru asta folosim Offset -> Rows ->Putem sa scriem cate coloane vrem sa aiba row ul nostru 
+
+de exemplu aici avem un row care are doua coloane 
+
+Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates minus molestiae porro alias aliquid nisi, doloremque fuga fugit? Quidem voluptas saepe esse quas maiores corporis repellat eaque dolore laudantium. Consequuntur.  
+
+Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates minus molestiae porro alias aliquid nisi, doloremque fuga fugit? Quidem voluptas saepe esse quas maiores corporis repellat eaque dolore laudantium. Consequuntur.  
+
+Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates minus molestiae porro alias aliquid nisi, doloremque fuga fugit? Quidem voluptas saepe esse quas maiores corporis repellat eaque dolore laudantium. Consequuntur.  
+
+Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates minus molestiae porro alias aliquid nisi, doloremque fuga fugit? Quidem voluptas saepe esse quas maiores corporis repellat eaque dolore laudantium. Consequuntur.  
+
+si asa putem sa scriem cum vrem sa arate rows nostru - de exemplu asa scrie ca pe ecran lg vrem sa aiba 4 coloane rows-cols-lg-4 
+
+-> GAP 
+
+tot ce tine de gap in bootstrap - este intre 1 si 5 ca si valoare 
+
+asa o sa avem un gap 5 intre coloane  
+
+ 
+
+ 
+
+-> Pot sa am un row intr un row  
+
+ 
+
+-> ! Trebuie sa avem grija la rows -> tot ce este intr un row trebuie sa fie col 
+
+->! Mereu trebuie  sa avem un container care are un row si tot ce e in row trebuie sa fie columns 
+
+ 
+
+ 
+
+*******************************TABLE***************************************** 
+
+-> Mereu cand folosim table -> trebuie sa folosim class=’table’ 
+
+ 
+
+-> pentru un table rosu avem class="table table-primary" 
+
+Si pentru rosu avem       <table class="table table-danger"> 
+
+Pentru un table gri avem <table class="table table-secondary"> 
+
+Pentru table succes avem <table class="table table-success"> 
+
+Pentru galbel avem <table class="table table-warning"> 
+
+Pentru negru avem <table class="table table-dark"> 
+
+ 
+
+ 
+
+Pentru a  putea face hover pe rows urile unui tabel folosim : 
+
+      <table class="table table-hover"> 
+
+ 
+
+ 
+
+Ca sa avem border la tabel scriem asa: 
+
+      <table class="table table-bordered"> 
+
+ 
+Si o sa arate asa 
+
+ 
+
+-> Ca sa facem un table daca e mare sa aiba scroll 
+
+- folosim       <div class="table-responsive"> 
+
+ 
+
+ 
+
+ 
+
+-> Devider 
+
+- se poate folosi doar pe <thead> sau <tbody> 
+
+ 
+
+ 
+
+***********************************FORMS*********************************** 
+
+-< pentru a crea un label sau input pentru un form folosim: 
+ -        <label for="email" class="form-label">Email</label> 
+
+-        <input type="text" id="email" class="form-control" /> 
+
+ 
+
+Daca vrem sa avem un input mai mare/mic folosim lg/sm         <input type="text" id="email" class="form-control-sm" /> 
+
+ 
+
+Daca vrem sa facem inputul nefunctional folosim ‘desable’ 
+
+In bootstrap exista si alt lucruri in loc de un input normal -> range picker de exemblu (bara) 
+
+Daca vrem sa avem un select scrie<form> 
+
+        <label for="email" class="form-label">Email</label> 
+
+        <select class="form-select"> 
+
+          <option>One</option> 
+
+          <option>Two</option> 
+
+        </select> 
+
+        <button>Submit</button> 
+
+      </form> 
+
+ 
+
+CHECKBOX 
+
+Ca sa folosim checkbos  containerul din form trebuie sa aiba o clasa speciala:  form-check 
+
+ 
+
+Switch: 
+
+Ca sa folosim un Switc scriem  
+
+ 
+
+ 
+
+ 
+
+**************************ADVANCE BOOTSTRAP*************************** 
+
+-> FLOATING INPUT 
+
+-> Adica vrem cand facem click pe input sa aiba inputul o culoare in jurul lui 
+
+-> 
+
+-PENTRU CA FORMUL NOSTRU SA NU FACA NICIO VALIDARE DACA NU ARE NIMIC SCRIS IN INPUT ATUNCI FOLOSIM  ‘novalidate’ 
+
+ 
+
+ 
+
+**************************BUTTON***************************** 
+
+ 
+
+-> ca sa folosim un buton folosi class="btn btn-danger"> 
+
+-> tot asa intr un div care are clasa container 
+
+-> <div class="container"> 
+
+      <button class="btn btn-danger">Hello</button> 
+
+      <button class="btn btn-primary">Hello</button> 
+
+    </div> 
+
+ 
+
+->un buton poate fi si un link in acelasi timp daca il wrapuim intre <a></a> 
+
+<a href="https://google.com"> 
+
+        <button class="btn btn-danger">Hello</button> 
+
+      </a> 
+
+ 
+
+-> butoanele pot avea mai multe marimi – sm,md,xl etc. 
+
+      <button class="btn btn-danger btn-md">Hello</button> 
+
+      <button class="btn btn-primary btn-sm">Hello</button> 
+
+-> Daca vrem sa avem un buton care are doar o bordura si e transparen practic folosim -> btn-outline-secondary 
+
+ 
+
+*********************************ALERT********************************** 
+
+ 
+
+ 
+
+-ASA CREAM UN ALERT CU UN BUTON X IN EL 
+
+ 
+
+ 
+
+-> Ca sa aiba o animatie de fade trebuie sa adaugam o clasa bootstrap ‘fade show’ 
+
+ 
+
+*********************************CARD***************************** 
+
+ 
+
+ 
+
+ 
+
+*****************************Modals**************************** 
+
+ 
+
+-> ca sa putem folosi un modal avem nevoie de un buton pt al deschide 
+
+->ca sa linkum butonul cu modalul trebuie sa avem un atribut pe buton  
+
+-> trebuie sa folosim data-bs-target si data-bs-toggle 
+
+ 
+
+-> ca sa avem un fade frumos folosim atributul fade 
+
+-> putem sa ne impartim modalul nostru in  header , body si footer 
+
+->  
+
+ 
+
+-> ! Orice buton care vrem sa fie pentru close trebuie sa contina data-bs-dismiss=”modal” 
+
+=>Asa arata un buton care are un buton de close in el 
+
+ 
+
+=> Ca sa facem un modal scrollabil folosim ‘modal-dialog scrollable” 
+
+        <div class="modal-dialog modal-dialog-scrollable"> 
+
+ 

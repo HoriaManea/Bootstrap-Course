@@ -1,0 +1,92 @@
+->Daca folosim container-fluid o sa ocupe 100wv adica tot widthul
+    <div class="container-fluid">
+
+
+-> row reprezinta un row in container
+ - ca sa scriem ceva intr un row folosim .col
+ - si inauntrul unui col punem .box ccare e stilizat de noi
+ - daca scrie doar .col o sa ia cat mai mult posibil staiu posibil
+
+
+-> aici o sa avem 2 col intr un row care o sa apara unul langa altul intr un row<div class="container">
+      <div class="row">
+        <div class="col">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere
+          voluptates nobis debitis ab eos maxime in est hic, illum quia quis
+          accusantium autem, nam pariatur, veniam magni ut et reiciendis?
+        </div>
+        <div class="col">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere
+          voluptates nobis debitis ab eos maxime in est hic, illum quia quis
+          accusantium autem, nam pariatur, veniam magni ut et reiciendis?
+        </div>
+      </div>
+    </div>
+
+ -> Un row foloseste flexbox pentru a folosi col in row
+ -> Sistemul pe care il foloseste row este de 12 coloane, adica aici ca exemplu avem 4 coloane iar una ocupa 6 coloane deci jumatate din tot row-unul
+ <div class="container">
+      <div class="row">
+        <div class="col-6">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere
+          voluptates nobis debitis ab eos maxime in est hic, illum quia quis
+          accusantium autem, nam pariatur, veniam magni ut et reiciendis?
+        </div>
+        <div class="col">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere
+          voluptates nobis debitis ab eos maxime in est hic, illum quia quis
+          accusantium autem, nam pariatur, veniam magni ut et reiciendis?
+        </div>
+        <div class="col">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere
+          voluptates nobis debitis ab eos maxime in est hic, illum quia quis
+          accusantium autem, nam pariatur, veniam magni ut et reiciendis?
+        </div>
+        <div class="col">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere
+          voluptates nobis debitis ab eos maxime in est hic, illum quia quis
+          accusantium autem, nam pariatur, veniam magni ut et reiciendis?
+        </div>
+      </div>
+    </div>
+
+-> daca o sa avem in clase mai mult de 12 coloane scrise se va rupe pe urmatorul row
+-> Offset
+-> Folosim Offset pentru de exemplu avem doua coloane de col-3 si vrem intre ele sa avem un spatiu de o coloana - pentru asta folosim Offset
+-> Rows
+->Putem sa scriem cate coloane vrem sa aiba row ul nostru
+- de exemplu aici avem un row care are doua coloane<div class="conteiner">
+      <div class="row row-cols-2">
+        <div class="col">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates
+          minus molestiae porro alias aliquid nisi, doloremque fuga fugit?
+          Quidem voluptas saepe esse quas maiores corporis repellat eaque dolore
+          laudantium. Consequuntur.
+        </div>
+        <div class="col">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates
+          minus molestiae porro alias aliquid nisi, doloremque fuga fugit?
+          Quidem voluptas saepe esse quas maiores corporis repellat eaque dolore
+          laudantium. Consequuntur.
+        </div>
+        <div class="col">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates
+          minus molestiae porro alias aliquid nisi, doloremque fuga fugit?
+          Quidem voluptas saepe esse quas maiores corporis repellat eaque dolore
+          laudantium. Consequuntur.
+        </div>
+        <div class="col">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates
+          minus molestiae porro alias aliquid nisi, doloremque fuga fugit?
+          Quidem voluptas saepe esse quas maiores corporis repellat eaque dolore
+          laudantium. Consequuntur.
+        </div>
+      </div>
+    </div>
+
+- si asa putem sa scriem cum vrem sa arate rows nostru - de exemplu asa scrie ca pe ecran lg vrem sa aiba 4 coloane rows-cols-lg-4
+
+-> GAP
+- tot ce tine de gap in bootstrap - este intre 1 si 5 ca si valoare
+- asa o sa avem un gap 5 intre coloane       <div class="row row-cols-2 gy-5">
+-
